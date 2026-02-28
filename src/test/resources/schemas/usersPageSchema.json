@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "required": ["page", "per_page", "data"],
+  "properties": {
+    "data": {
+      "type": "array"
+    }
+  }
+}
