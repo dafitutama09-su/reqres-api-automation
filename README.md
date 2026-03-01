@@ -22,6 +22,7 @@ Pengujian dilakukan pada endpoint API Reqres dengan pendekatan clean structure, 
 ---
 
 ## Struktur Project
+![Extent Struktur](assets/struktur-1.png)
 
 
 ---
